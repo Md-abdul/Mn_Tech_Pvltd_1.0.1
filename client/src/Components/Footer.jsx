@@ -128,11 +128,11 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div className="mt-8 text-center">
+          {/* <div className="mt-8 text-center">
             <p className="text-cyan-100 text-sm md:text-base font-medium">
               For More Information Contact Us :- 9674387425
             </p>
-          </div>
+          </div> */}
 
           {/* Divider */}
           <hr className="my-6 border-cyan-300/30" />

@@ -102,8 +102,8 @@ const RefundPolicy = () => {
               For any refund-related queries, please contact our customer support:
             </p>
             <div className="bg-gray-100 dark:bg-gray-700 p-4 rounded-lg">
-              <p>Email: refunds@modevianinehertz.com</p>
-              <p>Phone: 9674387425 (Mon-Sat, 10 AM - 7 PM)</p>
+              <p>Email: consultingprimenova@gmail.com</p>
+              {/* <p>Phone: 9674387425 (Mon-Sat, 10 AM - 7 PM)</p> */}
               <p>Address: Modevia Ninehertz, Tech Park, Sector 62, Noida, Uttar Pradesh 201309</p>
             </div>
           </section>

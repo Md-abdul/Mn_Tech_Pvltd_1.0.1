@@ -78,8 +78,8 @@ const CancellationPolicy = () => {
                 <div>
                   <h4 className="font-medium mb-2">Customer Support</h4>
                   <ul className="list-disc pl-4 space-y-1 text-sm">
-                    <li>Call: 9674387425</li>
-                    <li>Email: cancellations@modevianinehertz.com</li>
+                    {/* <li>Call: 9674387425</li> */}
+                    <li>Email: consultingprimenova@gmail.com</li>
                     <li>Live Chat (Website/App)</li>
                     <li>Provide order number and details</li>
                   </ul>
@@ -207,7 +207,7 @@ const CancellationPolicy = () => {
               <p className="font-medium mb-2">Cancellation Support Team</p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
-                  <p><strong>Phone:</strong> 9674387425</p>
+                  {/* <p><strong>Phone:</strong> 9674387425</p> */}
                   {/* <p><strong>Email:</strong> cancellations@modevianinehertz.com</p> */}
                 </div>
                 <div>

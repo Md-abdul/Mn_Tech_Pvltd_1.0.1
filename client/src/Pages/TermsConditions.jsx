@@ -155,9 +155,9 @@ const TermsConditions = () => {
               9. Contact Information
             </h2>
             <div className="bg-gray-100 dark:bg-gray-700 p-4 rounded-lg">
-              <p><strong>Modevia Ninehertz</strong></p>
-              {/* <p>Email: legal@modevianinehertz.com</p> */}
-              <p>Phone: 9674387425</p>
+              <p><strong>Primenova Consulting</strong></p>
+              <p>Email: consultingprimenova@gmail.com</p>
+              {/* <p>Phone: 9674387425</p> */}
               {/* <p>Address: Tech Park, Sector 62, Noida, Uttar Pradesh 201309</p>
               <p>Business Hours: Monday to Saturday, 10:00 AM to 7:00 PM</p> */}
             </div>
