@@ -15,7 +15,7 @@ const TermsConditions = () => {
               1. Acceptance of Terms
             </h2>
             <p className="mb-4">
-              By accessing and using the Modevia Ninehertz website, products, or services, 
+              By accessing and using the Primenova Consulting website, products, or services, 
               you agree to be bound by these Terms and Conditions. If you do not agree with 
               any part of these terms, you must not use our services.
             </p>
@@ -59,9 +59,9 @@ const TermsConditions = () => {
               4. Intellectual Property Rights
             </h2>
             <p className="mb-4">
-              All content on the Modevia Ninehertz website, including but not limited to text, 
+              All content on the Primenova Consulting website, including but not limited to text, 
               graphics, logos, images, audio clips, digital downloads, and software, is the 
-              property of Modevia Ninehertz or its content suppliers and is protected by 
+              property of Primenova Consulting or its content suppliers and is protected by 
               international copyright laws.
             </p>
             <p>
@@ -104,7 +104,7 @@ const TermsConditions = () => {
               6. Limitation of Liability
             </h2>
             <p className="mb-4">
-              Modevia Ninehertz shall not be liable for any indirect, incidental, special, 
+              Primenova Consulting shall not be liable for any indirect, incidental, special, 
               consequential, or punitive damages resulting from:
             </p>
             <ul className="list-disc pl-6 space-y-2">

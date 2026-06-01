@@ -15,7 +15,7 @@ const RefundPolicy = () => {
               1. Overview
             </h2>
             <p className="mb-4">
-              At Modevia Ninehertz, we strive to ensure complete customer satisfaction with our products and services. 
+              At Primenova Consulting, we strive to ensure complete customer satisfaction with our products and services. 
               This Refund Policy outlines the terms and conditions under which refunds are processed.
             </p>
           </section>
@@ -104,7 +104,7 @@ const RefundPolicy = () => {
             <div className="bg-gray-100 dark:bg-gray-700 p-4 rounded-lg">
               <p>Email: consultingprimenova@gmail.com</p>
               {/* <p>Phone: 9674387425 (Mon-Sat, 10 AM - 7 PM)</p> */}
-              <p>Address: Modevia Ninehertz, Tech Park, Sector 62, Noida, Uttar Pradesh 201309</p>
+              <p>Address: Primenova Consulting, Tech Park, Sector 62, Noida, Uttar Pradesh 201309</p>
             </div>
           </section>
 
@@ -113,7 +113,7 @@ const RefundPolicy = () => {
               <strong>Last Updated:</strong> January 8, 2025
             </p>
             <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
-              Modevia Ninehertz reserves the right to modify this refund policy at any time. 
+              Primenova Consulting reserves the right to modify this refund policy at any time. 
               Changes will be effective immediately upon posting to the website.
             </p>
           </div>

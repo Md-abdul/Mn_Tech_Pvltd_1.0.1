@@ -188,7 +188,7 @@ const CancellationPolicy = () => {
               8. Force Majeure
             </h2>
             <p className="mb-4">
-              Modevia Ninehertz shall not be liable for any failure or delay in performance due to 
+              Primenova Consulting shall not be liable for any failure or delay in performance due to 
               circumstances beyond our reasonable control, including but not limited to:
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
@@ -226,7 +226,7 @@ const CancellationPolicy = () => {
               <strong>Last Updated:</strong> January 8, 2025
             </p>
             <p className="text-sm text-gray-600 dark:text-gray-400 mt-2">
-              Modevia Ninehertz reserves the right to modify this cancellation policy. 
+              Primenova Consulting reserves the right to modify this cancellation policy. 
               The policy applicable to your order will be the one in effect at the time of order placement.
             </p>
           </div>
