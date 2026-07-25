@@ -43,7 +43,7 @@ const corsOptions = {
         return callback(null, true);
       }
     } catch (err) {
-      console.error("❌ Error parsing origin URL:", err);
+      console.error("Error parsing origin URL:", err);
     }
 
     return callback(new Error("Not allowed by CORS"));
