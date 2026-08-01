@@ -11,7 +11,6 @@ const shortid = require("shortid");
 const mongoose = require("mongoose");
 const crypto = require("crypto"); // Add this import at the top
 
-// Add this route to INITIATE Google auth
 // Handle frontend -> /auth/google?state=...
 router.get("/", (req, res) => {
   const state = req.query.state; // <-- catch it here
