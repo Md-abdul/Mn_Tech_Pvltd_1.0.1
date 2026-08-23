@@ -52,13 +52,7 @@ export const AuthProvider = ({ children }) => {
     navigate("/profile");
   };
 
-  // const logout = () => {
-  //   localStorage.removeItem("token");
-  //   localStorage.removeItem("userId");
-  //   localStorage.removeItem("user");
-  //   setUser(null);
-  //   navigate("/login");
-  // };
+
 
    const logout = async () => {
     try {
