@@ -14,6 +14,7 @@ dotenv.config();
 const app = express();
 
 // Database connection
+// db deployment test
 connectDB();
 
 //CORS configuration
