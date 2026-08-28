@@ -20,6 +20,7 @@ connectDB();
 //CORS configuration
 const allowedOrigins = [
   "https://primenovaconsulting.club",
+  // merge frontend & backed
   "https://www.primenovaconsulting.club",
   "http://localhost:5173", // Local dev Vite
   "http://localhost:3000", 
