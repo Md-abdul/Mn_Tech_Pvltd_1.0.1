@@ -79,7 +79,7 @@ app.use(passport.session());
 
 // Test route
 app.get("/", (req, res) => {
-  res.send("elcome to Maglan Technology API.");
+  res.send("welcome to Maglan Technology API.");
 });
 
 // Routes
