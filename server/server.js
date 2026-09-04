@@ -91,5 +91,6 @@ app.use("/api/video_upload", videoRoutes);
 // Server start
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
+  // vercel config
   console.log(`Server is running on port ${PORT}`);
 });
