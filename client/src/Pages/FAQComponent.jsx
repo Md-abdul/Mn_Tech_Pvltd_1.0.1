@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 
+// client expected faq changed
 const FAQComponent = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
