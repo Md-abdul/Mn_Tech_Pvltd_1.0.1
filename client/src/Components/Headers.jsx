@@ -7,7 +7,7 @@ const Headers = () => {
   const slides = [
     {
       title: "Empower Your Business",
-      highlight: "IT Solutions",
+      highlight: "IT Solution for Business",
       description:
         "Delivering innovative software development, cloud computing, cybersecurity, and digital transformation services for modern businesses.",
       bgImage:
