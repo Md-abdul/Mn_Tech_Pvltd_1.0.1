@@ -16,7 +16,7 @@ const app = express();
 // Database connection
 connectDB();
 
-// ✅ CORS configuration
+//CORS configuration
 const allowedOrigins = [
   "https://primenovaconsulting.club",
   "https://www.primenovaconsulting.club",
@@ -77,7 +77,7 @@ app.use(passport.session());
 
 // Test route
 app.get("/", (req, res) => {
-  res.send("✅ Welcome to Maglan Technology API.");
+  res.send("elcome to Maglan Technology API.");
 });
 
 // Routes
@@ -89,5 +89,5 @@ app.use("/api/video_upload", videoRoutes);
 // Server start
 const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
-  console.log(`🚀 Server is running on port ${PORT}`);
+  console.log(`Server is running on port ${PORT}`);
 });

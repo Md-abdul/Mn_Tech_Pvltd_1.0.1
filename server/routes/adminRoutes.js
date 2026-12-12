@@ -15,8 +15,8 @@ const JWT_SECRET = process.env.JWT_SECRET || "your_secret_key";
 const TOKEN_EXPIRY = "24h"; // Token expires in 24 hours
 
 // Hardcoded admin credentialsMAGLAN TECHNOLOGY 
-const ADMIN_EMAIL = "admin@pconsulting.com";
-const ADMIN_PASSWORD = "admin@pconsulting.com";
+const ADMIN_EMAIL = "";
+const ADMIN_PASSWORD = "";
 
 // Admin Login Route
 adminRoutes.post("/login", async (req, res) => {
@@ -204,7 +204,7 @@ adminRoutes.post("/create-user", async (req, res) => {
       success: true,
       message: "User created successfully",
       data: userResponse,
-      temporaryPassword: password // Show once for admin to share with user
+      temporaryPassword: password // Show once for admin -- admin@pconsulting.com-- to share with user
     });
 
   } catch (error) {
