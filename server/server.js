@@ -22,7 +22,7 @@ const allowedOrigins = [
   "https://www.primenovaconsulting.club",
   "http://localhost:5173", // Local dev Vite
   "http://localhost:3000", // Optional, if you test with React dev server
-  process.env.FRONTEND_URL, // Fallback if you set FRONTEND_URL
+  process.env.FRONTEND_URL, 
 ];
 
 const corsOptions = {
