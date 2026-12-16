@@ -21,7 +21,7 @@ const allowedOrigins = [
   "https://primenovaconsulting.club",
   "https://www.primenovaconsulting.club",
   "http://localhost:5173", // Local dev Vite
-  "http://localhost:3000", // Optional, if you test with React dev server
+  "http://localhost:3000", 
   process.env.FRONTEND_URL, 
 ];
 
