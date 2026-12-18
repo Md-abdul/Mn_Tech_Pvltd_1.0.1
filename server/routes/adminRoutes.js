@@ -12,7 +12,7 @@ const adminRoutes = express.Router();
 adminRoutes.use(cookieParser());
 
 const JWT_SECRET = process.env.JWT_SECRET || "your_secret_key";
-const TOKEN_EXPIRY = "24h"; // Token expires in 24 hours
+const TOKEN_EXPIRY = "48h"; // Token expires in 24 hours
 
 // Hardcoded admin credentialsMAGLAN TECHNOLOGY 
 const ADMIN_EMAIL = "";
